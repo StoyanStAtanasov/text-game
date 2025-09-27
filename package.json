@@ -1,0 +1,16 @@
+{
+  "name": "text-snake-game",
+  "version": "1.0.0",
+  "description": "A simple text-based Snake game in Node.js",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "typescript": "^5.9.2"
+  }
+}
